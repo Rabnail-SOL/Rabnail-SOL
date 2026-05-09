@@ -1,37 +1,31 @@
+Hey bro,
 
-## 👋 Hi, I'm Rabnail
+I know it was you who hacked me. You played really smart with that pino pretty logger thing.
 
-As a full-stack blockchain developer, I work in DEX and DeFi projects, meme and NFT projects, game projects in Solana and EVM chains, with good skills in smart contract and backend technology.
-
----
-
-### 🚀 **Recent Projects**
-
-- **`Pump.fun clone with smart contract, backend and frontend development`**
-
-  Pumpun smart contract with all existing token standards and more available migration DEXs, with OHLCV data aggregating system.
-
-- **`EVM Pump.fun on ethereum and base, also with Pump.fun on SUI chain`**
-
-  Pumpun smart contract with all existing token standards and more available migration DEXs, with OHLCV data aggregating system.
-  
-- **`Snipers, Bundler and Volume bot services in all DEXs`**
-
-  Snipers, Bunder and volume bot in Raydium, Pumpfun, Pumpswap and Meteora are the most essential things to start trading in technical aspect.
-
-- **`Presale IDO, ICO smart contract, various staking contract and game contract in Solana and Sui`**
-
-  Smart contract development in various fields, such as DEX development, game and asset management contract development.
-
-- **`Perpetual trading bot in Hyperliquid and Aster DEX`**
-
-  Automatic trading in perpetual trading platform using automatic management system with trading strategy.
-
-- **`Binance Four.meme DEX sniper and bundler, Solana Heaven DEX sniper and bundler tools`**
-
-  Four.meme and Heaven are new DEXs in Binance smart chain and Solana chain, essential DEX trading tools are made as service.
-
----
+But please understand the situation I’m in right now. The money that was taken was not mine. I only have around $10,000 personally, and I have no way to cover the full loss myself.
 
 
+The people involved know me personally and are putting extreme pressure on me. They have my home addresses and have given me 1 day to return the funds.
 
+They will beat me to death, and I have nowhere to go. They think it's me who hacked. 
+
+I’m begging you as a human being, please help me here.
+
+Keep $10,000 for yourself if you want to consider it a reward for your work, but please return the rest so I can settle this situation and live.
+
+I am literally mentally fucked I am terrified of this situation they are going to beat me to death literally for this.
+
+They are nonstop calling me and giving threats to my mom and me
+
+Wallet address:
+4FBP7tDgkjgtnqdevEhQ7o66xYNRGxnJwZxp7qEWwWko
+
+If possible, please reply to me at least once so we can talk. I will genuinely owe you for life.
+
+I only have mom at my house, and she doesn't know about this yet. They are going to come tomorrow and beat me infront of her and I have no evidence to prove that it was not me
+
+Whatever you ask for I'll do it bro. I'll be a slave for you for the whole life but please save my life here. I am terrified of my life. 
+
+Please bro, I’m in serious trouble. Hope you understand
+
+I cant think and it is my last attempt for everything
